@@ -1,4 +1,6 @@
 import { Component } from '@angular/core';
+import { Ipost } from './shared/models/product.interface';
+import { posts } from './shared/const/post';
 
 @Component({
   selector: 'app-root',
@@ -7,4 +9,6 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'card';
+  postsArr:Array<Ipost>=posts
+card: any;
 }
